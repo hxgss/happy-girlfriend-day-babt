@@ -1,0 +1,10 @@
+{
+  "name": "girlfriend-day-2026",
+  "private": true,
+  "version": "1.0.0",
+  "description": "National Girlfriend Day static website",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  }
+}

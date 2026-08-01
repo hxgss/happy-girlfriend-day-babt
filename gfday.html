@@ -1,0 +1,1591 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      window["__codeletBootstrap__"] = JSON.parse(
+        '{"A":"A","B":"20260731-05-8d4b1dd","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Broken Glyph":"YADZ-exUkv0,0","Canva Sans":"YAFdJjTk5UU,0","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Ghost Mono":"YAHO2EIdDP0,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YADy3sAhvXQ,0","Oleo Script":"YACgEQQ14jI,0","Playfair Display":"YAFdJhem5V8,1","Poppins":"YAE5fPSY9qM,0","Press Start 2P":"YAFyGr-8pmQ,0","Source Sans 3":"YAG4lO1Mj10,0","Space Grotesk":"YAHO2sjPCSM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Trebuchet MS":"YAFcfrglpVA,0","Verdana":"YAGzXTctYtQ,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0"}}',
+      );
+    </script>
+    <script
+      src="/_sdk/1c274b9c2bdd3519.telemetry_sdk.js"
+      integrity="sha512-QvDGWM2/VIwB7KXA4cwqkIBlxCdJGd0uO9ksM8wsqNKNiFgewrwdYlGY9ioCTg42Djm5Sw7uha/WH60UzzKOhQ=="
+    ></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>National Girlfriend Day</title>
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #454568;
+        --purple: #7773a5;
+        --soft: #f7f5fc;
+        --pink: #f2cddd;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        width: 100%;
+        margin: 0;
+        overflow: hidden;
+        color: var(--ink);
+        font-family: "DM Sans", sans-serif;
+      }
+      button {
+        font: inherit;
+      }
+      .display-font {
+        font-family: "Fraunces", serif;
+      }
+      .app-shell {
+        width: 100%;
+        min-height: calc(100 * min(var(--vh, 1vh), 1vh));
+        overflow: hidden;
+        position: relative;
+        isolation: isolate;
+      }
+      .cloud {
+        position: absolute;
+        z-index: -1;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.42);
+        animation: drift 8s ease-in-out infinite alternate;
+      }
+      .cloud::before,
+      .cloud::after {
+        content: "";
+        position: absolute;
+        border-radius: 999px;
+        background: inherit;
+      }
+      .cloud::before {
+        width: 55%;
+        height: 150%;
+        top: -65%;
+        left: 20%;
+      }
+      .cloud::after {
+        width: 45%;
+        height: 125%;
+        top: -42%;
+        right: 12%;
+      }
+      .cloud-a {
+        width: 180px;
+        height: 52px;
+        top: 12%;
+        left: -42px;
+      }
+      .cloud-b {
+        width: 125px;
+        height: 36px;
+        right: 7%;
+        bottom: 18%;
+        animation-delay: -3s;
+      }
+      .cloud-c {
+        width: 150px;
+        height: 44px;
+        bottom: 6%;
+        left: 11%;
+        animation-delay: -5s;
+      }
+      .loader {
+        position: fixed;
+        inset: 0;
+        z-index: 50;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(145deg, #c8c8df, #e9ddec);
+        transition:
+          opacity 0.7s ease,
+          visibility 0.7s ease;
+      }
+      .loader.is-gone {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .loader-heart {
+        font-size: 4rem;
+        animation: heart 1s ease-in-out infinite alternate;
+      }
+      .loader-card {
+        text-align: center;
+        padding: 2rem;
+      }
+      .loader-line {
+        width: 150px;
+        height: 7px;
+        overflow: hidden;
+        margin: 1.2rem auto 0;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.55);
+      }
+      .loader-line span {
+        display: block;
+        width: 45%;
+        height: 100%;
+        border-radius: inherit;
+        background: #7773a5;
+        animation: load 1.4s ease-in-out infinite;
+      }
+      .topline {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 20;
+        width: 100%;
+        padding: 1.1rem 1.25rem;
+        pointer-events: none;
+      }
+      .topline-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: auto;
+      }
+      .music-chip {
+        pointer-events: auto;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        max-width: min(320px, 72vw);
+        padding: 0.5rem 0.6rem 0.5rem 0.85rem;
+        border: 1px solid rgba(255, 255, 255, 0.9);
+        border-radius: 999px;
+        box-shadow: 0 10px 25px rgba(83, 83, 130, 0.16);
+        backdrop-filter: blur(12px);
+      }
+      .music-chip p {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .music-details {
+        flex: 1 1 170px;
+        min-width: 0;
+        line-height: 1.15;
+      }
+      .volume-control {
+        display: block;
+        width: 0;
+        height: 4px;
+        margin-top: 0;
+        appearance: none;
+        border-radius: 999px;
+        background: #d8d5ef;
+        cursor: pointer;
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          width 0.2s ease,
+          margin-top 0.2s ease,
+          opacity 0.2s ease;
+      }
+      .volume-control::-webkit-slider-thumb {
+        width: 13px;
+        height: 13px;
+        appearance: none;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        background: #b9b3df;
+        box-shadow: 0 2px 5px rgba(83, 83, 130, 0.25);
+      }
+      .volume-control::-moz-range-thumb {
+        width: 11px;
+        height: 11px;
+        border: 2px solid #fff;
+        border-radius: 50%;
+        background: #b9b3df;
+        box-shadow: 0 2px 5px rgba(83, 83, 130, 0.25);
+      }
+      .music-details:hover .volume-control,
+      .music-details:focus-within .volume-control {
+        width: 100%;
+        margin-top: 0.45rem;
+        opacity: 1;
+        pointer-events: auto;
+      }
+      .music-link {
+        display: grid;
+        place-items: center;
+        flex: none;
+        width: 34px;
+        height: 34px;
+        border: 0;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+      }
+      .music-link:hover {
+        transform: scale(1.08);
+      }
+      .music-icon {
+        display: inline-block;
+        font-size: 0.95rem;
+        line-height: 1;
+        transition: transform 0.2s ease;
+      }
+      .music-link.is-playing .music-icon {
+        animation: musicPulse 0.8s ease-in-out infinite alternate;
+      }
+      .page-stage {
+        width: 100%;
+        min-height: calc(100 * min(var(--vh, 1vh), 1vh));
+        position: relative;
+      }
+      .page {
+        position: absolute;
+        inset: 0;
+        display: none;
+        overflow-y: auto;
+        padding: 5.7rem 1.25rem 6.3rem;
+        opacity: 0;
+        transform: translateX(38px);
+      }
+      .page.active {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: pageIn 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      }
+      .page-content {
+        width: 100%;
+        max-width: 1080px;
+        margin: auto;
+      }
+      .glass {
+        border: 1px solid rgba(255, 255, 255, 0.83);
+        box-shadow: 0 18px 50px rgba(94, 94, 145, 0.14);
+        backdrop-filter: blur(12px);
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      .active .reveal {
+        animation: reveal 0.65s ease forwards;
+      }
+      .active .reveal:nth-child(2) {
+        animation-delay: 0.13s;
+      }
+      .active .reveal:nth-child(3) {
+        animation-delay: 0.25s;
+      }
+      .active .reveal:nth-child(4) {
+        animation-delay: 0.37s;
+      }
+      .mascot {
+        filter: drop-shadow(0 16px 16px rgba(93, 90, 145, 0.18));
+        animation: bob 3.5s ease-in-out infinite;
+      }
+      .memory-card {
+        overflow: hidden;
+        border: 5px solid rgba(255, 255, 255, 0.75);
+        box-shadow: 0 10px 25px rgba(83, 83, 130, 0.14);
+      }
+      .memory-card img {
+        transition: transform 0.4s ease;
+      }
+      .memory-card:hover img {
+        transform: scale(1.06);
+      }
+      .gift-card,
+      .reason-card {
+        border: 1px solid rgba(255, 255, 255, 0.88);
+        box-shadow: 0 12px 28px rgba(83, 83, 130, 0.13);
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+      .gift-card:hover,
+      .reason-card:hover,
+      .gift-card.is-open,
+      .reason-card.is-open {
+        transform: translateY(-5px) rotate(-0.5deg);
+        box-shadow: 0 20px 34px rgba(83, 83, 130, 0.19);
+      }
+      .gift-message,
+      .reason-message {
+        max-height: 0;
+        opacity: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.35s ease,
+          opacity 0.25s ease,
+          margin 0.35s ease;
+      }
+      .gift-card.is-open > .gift-message,
+      .reason-card.is-open > .reason-message {
+        max-height: 130px;
+        opacity: 1;
+        margin-top: 0.65rem;
+      }
+      .reason-card {
+        min-height: 105px;
+        text-align: left;
+        cursor: pointer;
+      }
+      .page[data-page="4"].active {
+        align-items: flex-start;
+      }
+      .page[data-page="2"].active {
+        align-items: flex-start;
+      }
+      .page[data-page="4"] .page-content {
+        padding-bottom: 1rem;
+      }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(1) { animation-delay: 0.1s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(2) { animation-delay: 0.18s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(3) { animation-delay: 0.26s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(4) { animation-delay: 0.34s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(5) { animation-delay: 0.42s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(6) { animation-delay: 0.5s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(7) { animation-delay: 0.58s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(8) { animation-delay: 0.66s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(9) { animation-delay: 0.74s; }
+      .page[data-page="4"].active .reason-card.reveal:nth-child(10) { animation-delay: 0.82s; }
+      .nav-bar {
+        position: fixed;
+        z-index: 20;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 1rem 1.25rem 1.25rem;
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        max-width: 500px;
+        margin: auto;
+      }
+      .nav-button {
+        min-width: 102px;
+        border: 0;
+        border-radius: 999px;
+        padding: 0.72rem 1rem;
+        cursor: pointer;
+        box-shadow: 0 10px 20px rgba(83, 83, 130, 0.15);
+        transition:
+          transform 0.2s ease,
+          opacity 0.2s ease;
+      }
+      .nav-button:hover {
+        transform: translateY(-2px);
+      }
+      .nav-button:disabled {
+        opacity: 0.38;
+        cursor: not-allowed;
+        transform: none;
+      }
+      .dots {
+        display: flex;
+        gap: 0.4rem;
+      }
+      .dot {
+        width: 9px;
+        height: 9px;
+        padding: 0;
+        border: 0;
+        border-radius: 50%;
+        cursor: pointer;
+        background: rgba(91, 93, 131, 0.28);
+      }
+      .dot.active {
+        width: 25px;
+        border-radius: 999px;
+        background: #7773a5;
+      }
+      .focusable:focus-visible {
+        outline: 3px solid #726eaa;
+        outline-offset: 4px;
+      }
+      @keyframes drift {
+        from {
+          transform: translateX(-8px);
+        }
+        to {
+          transform: translateX(16px);
+        }
+      }
+      @keyframes bob {
+        0%,
+        100% {
+          transform: translateY(0) rotate(-1deg);
+        }
+        50% {
+          transform: translateY(-10px) rotate(2deg);
+        }
+      }
+      @keyframes heart {
+        from {
+          transform: scale(0.88);
+        }
+        to {
+          transform: scale(1.12);
+        }
+      }
+      @keyframes musicPulse {
+        from {
+          transform: scale(0.86);
+        }
+        to {
+          transform: scale(1.1);
+        }
+      }
+      @keyframes load {
+        0% {
+          transform: translateX(-110%);
+        }
+        100% {
+          transform: translateX(250%);
+        }
+      }
+      @keyframes pageIn {
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+      @keyframes reveal {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @media (max-width: 640px) {
+        .cloud-b {
+          display: none;
+        }
+        .page {
+          padding-left: 1rem;
+          padding-right: 1rem;
+        }
+      }
+    </style>
+    <script
+      src="/_sdk/63b5ed99e5b990a7.data_sdk.js"
+      type="text/javascript"
+      integrity="sha512-fLUGE0rNLPgXS9olxs6QORKg6Diqpi0PSKoNistdAaH/GruBuq5/XhrOdSOcKfqcIIRQ1KvO66J1vCBvvLj4rA=="
+    ></script>
+    <script
+      src="/_sdk/797e0a7e8af7c7f8.resizing_sdk.js"
+      type="text/javascript"
+      integrity="sha512-giNZj5eBnASPpYcJXEVOn6FguxFDnaH+gnf5nbRfUgfRDqtOdV+5Dna/CwvXiPeR//Plhtbt32CML3VF4+oCLw=="
+    ></script>
+  </head>
+  <body
+    data-template-id="__page-root"
+    style="
+      background: linear-gradient(
+        145deg,
+        rgb(200, 200, 223),
+        rgb(233, 221, 236)
+      );
+    "
+  >
+    <div class="app-shell">
+      <div class="cloud cloud-a" aria-hidden="true"></div>
+      <div class="cloud cloud-b" aria-hidden="true"></div>
+      <div class="cloud cloud-c" aria-hidden="true"></div>
+      <div id="loading-screen" class="loader" aria-live="polite">
+        <div class="loader-card">
+          <div class="loader-heart" aria-hidden="true">☁️💗</div>
+          <p
+            data-template-id="loader-text"
+            class="canva-text mt-5 font-semibold"
+            style="
+              color: rgb(87, 87, 127);
+              font-weight: 600;
+              font-style: normal;
+              font-size: 16px;
+            "
+          >
+            Putting together something made just for you...
+          </p>
+          <div class="loader-line" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+      <header class="topline">
+        <div class="topline-inner">
+          <p
+            data-template-id="header-mark"
+            class="canva-text text-sm font-semibold tracking-wide"
+            style="
+              color: rgb(89, 90, 134);
+              font-weight: 700;
+              font-style: normal;
+              font-size: 16px;
+              letter-spacing: 0.04rem;
+            "
+          >
+            for my favorite person
+          </p>
+          <aside
+            data-template-id="music-chip"
+            class="canva-panel music-chip"
+            style="background: rgba(255, 255, 255, 0.62)"
+          >
+            <i
+              data-lucide="music-2"
+              aria-hidden="true"
+              class="h-4 w-4 flex-none"
+            ></i>
+            <div class="music-details">
+              <p
+                data-template-id="song-title"
+                class="canva-text text-xs font-semibold"
+                style="
+                  color: rgb(83, 84, 119);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                Reach Out And Kiss Me
+              </p>
+              <p
+                data-template-id="song-artist"
+                class="canva-text mt-0.5 text-xs"
+                style="
+                  color: rgb(104, 105, 137);
+                  font-weight: 500;
+                  font-style: normal;
+                  font-size: 13px;
+                "
+              >
+                Love Spells
+              </p>
+              <input
+                id="volume-control"
+                class="volume-control focusable"
+                type="range"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.7"
+                aria-label="Music volume"
+              />
+            </div>
+            <button
+              id="spotify-button"
+              data-template-id="spotify-button"
+              class="canva-button music-link focusable"
+              type="button"
+              aria-label="Play Reach Out And Kiss Me by Love Spells"
+              style="background: rgb(119, 115, 165); color: rgb(255, 255, 255)"
+            >
+              <span class="music-icon" aria-hidden="true">▶</span>
+            </button>
+          </aside>
+        </div>
+      </header>
+      <main class="page-stage" aria-live="polite">
+        <section class="page active" data-page="0" aria-label="Welcome">
+          <div class="page-content max-w-3xl text-center">
+            <div
+              data-template-id="welcome-panel"
+              class="canva-panel glass rounded-[2.5rem] px-7 py-10 sm:px-12 sm:py-14"
+              style="background: rgba(255, 255, 255, 0.58)"
+            >
+              <div class="reveal text-5xl" aria-hidden="true">♡</div>
+              <p
+                data-template-id="welcome-eyebrow"
+                class="canva-text reveal mt-5 text-xs font-bold uppercase tracking-[.18em]"
+                style="
+                  color: rgb(119, 115, 165);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                ·- Моя любимая -·
+              </p>
+              <h1
+                data-template-id="welcome-title"
+                class="canva-text display-font reveal mt-4 font-semibold leading-tight"
+                style="
+                  color: rgb(69, 69, 104);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 32px;
+                  line-height: 1.08;
+                "
+              >
+                this is just for you
+              </h1>
+              <p
+                data-template-id="welcome-message"
+                class="canva-text reveal mx-auto mt-6 max-w-2xl leading-relaxed"
+                style="
+                  color: rgb(92, 93, 130);
+                  font-weight: 400;
+                  font-style: normal;
+                  font-size: 18px;
+                  line-height: 1.6;
+                "
+              >
+                to remind you how loved you are <br />
+                and how lucky I am that I get to love you
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="page" data-page="1" aria-label="Our story">
+          <div class="page-content">
+            <div
+              data-template-id="hero-panel"
+              class="canva-panel glass grid overflow-hidden rounded-[2.25rem] p-7 sm:p-10 lg:grid-cols-[1.1fr_.9fr] lg:items-center lg:gap-8"
+              style="background: rgba(255, 255, 255, 0.55)"
+            >
+              <div>
+                <p
+                  data-template-id="hero-eyebrow"
+                  class="canva-text reveal text-xs font-bold uppercase tracking-[.18em]"
+                  style="
+                    color: rgb(119, 115, 165);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  - a little note -
+                </p>
+                <h2
+                  data-template-id="hero-title"
+                  class="canva-text display-font reveal mt-4 font-semibold leading-tight"
+                  style="
+                    color: rgb(69, 69, 104);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 24px;
+                    line-height: 1.08;
+                  "
+                >
+                  You turn even the simplest moments into memories that stay
+                  with me long after they've passed
+                </h2>
+                <p
+                  data-template-id="hero-note"
+                  class="canva-text reveal mt-5 max-w-xl leading-relaxed"
+                  style="
+                    color: rgb(92, 93, 130);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 18px;
+                    line-height: 1.6;
+                  "
+                >
+                  Today is for celebrating you — your laugh, your gentle heart,
+                  and all the cutesy little ways you do everything
+                </p>
+                <p
+                  data-template-id="hero-signature"
+                  class="canva-text reveal mt-6 text-sm font-semibold italic"
+                  style="
+                    color: rgb(116, 113, 158);
+                    font-weight: 600;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  ♡
+                </p>
+              </div>
+              <div
+                data-template-id="cinnamoroll-character"
+                class="mascot mx-auto mt-8 w-full max-w-[275px] lg:mt-0"
+                role="img"
+                aria-label="Cinnamoroll"
+              >
+                <svg viewBox="0 0 320 260">
+                  <title>Cinnamoroll</title>
+                  <path d="M111 88C75 76 36 91 37 128c1 38 25 79 51 77 27-3 31-48 27-87z" fill="#f9fbff" stroke="#7775a7" stroke-width="5" stroke-linejoin="round"></path>
+                  <path d="M209 88c36-12 75 3 74 40-1 38-25 79-51 77-27-3-31-48-27-87z" fill="#f9fbff" stroke="#7775a7" stroke-width="5" stroke-linejoin="round"></path>
+                  <ellipse cx="160" cy="120" rx="78" ry="66" fill="#f9fbff" stroke="#7775a7" stroke-width="5"></ellipse>
+                  <circle cx="132" cy="117" r="7" fill="#7ba8d9"></circle>
+                  <circle cx="188" cy="117" r="7" fill="#7ba8d9"></circle>
+                  <ellipse cx="113" cy="140" rx="12" ry="7" fill="#f4c5d6"></ellipse>
+                  <ellipse cx="207" cy="140" rx="12" ry="7" fill="#f4c5d6"></ellipse>
+                  <path d="M145 147q7 9 15 0q8 9 15 0" fill="none" stroke="#4e547a" stroke-width="4" stroke-linecap="round"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="page" data-page="2" aria-label="Tiny gifts">
+          <div class="page-content max-w-5xl">
+            <div class="text-center">
+              <p
+                data-template-id="gift-eyebrow"
+                class="canva-text reveal text-xs font-bold uppercase tracking-[.18em]"
+                style="
+                  color: rgb(119, 115, 165);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                a few small things for you
+              </p>
+              <h2
+                data-template-id="gift-title"
+                class="canva-text display-font reveal mt-3 font-semibold"
+                style="
+                  color: rgb(69, 69, 104);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 24px;
+                "
+              >
+                Open your tiny gifts
+              </h2>
+              <p
+                data-template-id="gift-helper"
+                class="canva-text reveal mt-3"
+                style="
+                  color: rgb(104, 105, 137);
+                  font-weight: 400;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                Each one has a little reminder of how loved you are
+              </p>
+            </div>
+            <div class="mt-8 grid items-start gap-5 md:grid-cols-3">
+              <button
+                data-template-id="gift-one"
+                class="canva-card gift-card focusable reveal rounded-[1.75rem] p-6 text-left"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(238, 231, 244)"
+              >
+                <span class="text-4xl" aria-hidden="true">🎀</span>
+                <h3
+                  data-template-id="gift-one-title"
+                  class="canva-text mt-4 font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  A ribbon for your heart
+                </h3>
+                <p
+                  data-template-id="gift-one-message"
+                  class="canva-text gift-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  You are so deeply cherished — not just today, but in every
+                  ordinary moment too
+                </p>
+              </button>
+              <button
+                data-template-id="gift-two"
+                class="canva-card gift-card focusable reveal rounded-[1.75rem] p-6 text-left"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(227, 233, 240)"
+              >
+                <span class="text-4xl" aria-hidden="true">☁️</span>
+                <h3
+                  data-template-id="gift-two-title"
+                  class="canva-text mt-4 font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  A pocketful of clouds
+                </h3>
+                <p
+                  data-template-id="gift-two-message"
+                  class="canva-text gift-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 104, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  I hope I'll always be one of your safe places, somewhere soft
+                  for you to land
+                </p>
+              </button>
+              <button
+                data-template-id="gift-three"
+                class="canva-card gift-card focusable reveal rounded-[1.75rem] p-6 text-left"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(240, 220, 231)"
+              >
+                <span class="text-4xl" aria-hidden="true">💌</span>
+                <h3
+                  data-template-id="gift-three-title"
+                  class="canva-text mt-4 font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  A love letter
+                </h3>
+                <p
+                  data-template-id="gift-three-message"
+                  class="canva-text gift-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  Thank you for being wonderfully, unmistakably you. I’m so
+                  lucky you’re mine
+                </p>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="page" data-page="3" aria-label="Days together">
+          <div class="page-content max-w-3xl text-center">
+            <div
+              data-template-id="days-panel"
+              class="canva-panel glass rounded-[2.5rem] px-7 py-12 sm:px-12"
+              style="background: rgba(237, 235, 248, 0.66)"
+            >
+              <p
+                data-template-id="days-eyebrow"
+                class="canva-text reveal text-xs font-bold uppercase tracking-[.18em]"
+                style="
+                  color: rgb(119, 115, 165);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                our favorite number
+              </p>
+              <h2
+                data-template-id="days-title"
+                class="canva-text display-font reveal mt-4 font-semibold"
+                style="
+                  color: rgb(69, 69, 104);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 24px;
+                "
+              >
+                Every day with you has been a gift
+              </h2>
+              <div
+                class="reveal mx-auto my-8 grid h-40 w-40 place-items-center rounded-full border-[9px] border-white/65 bg-white/35 shadow-inner"
+              >
+                <div>
+                  <p
+                    id="day-count"
+                    class="display-font text-5xl font-bold"
+                    aria-label="Days together"
+                  ></p>
+                  <p
+                    data-template-id="days-label"
+                    class="canva-text mt-1 text-xs font-bold uppercase tracking-[.14em]"
+                    style="
+                      color: rgb(119, 115, 165);
+                      font-weight: 700;
+                      font-style: normal;
+                      font-size: 16px;
+                    "
+                  >
+                    days together
+                  </p>
+                </div>
+              </div>
+              <p
+                data-template-id="days-message"
+                class="canva-text reveal mx-auto max-w-xl leading-relaxed"
+                style="
+                  color: rgb(92, 93, 130);
+                  font-weight: 400;
+                  font-style: normal;
+                  font-size: 17px;
+                  line-height: 1.6;
+                "
+              >
+                and somehow, I still find more reasons to love you with every
+                passing day, even when I think I've already found them all
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="page" data-page="4" aria-label="Reasons I love you">
+          <div class="page-content max-w-5xl">
+            <div class="text-center">
+              <p
+                data-template-id="reasons-eyebrow"
+                class="canva-text reveal text-xs font-bold uppercase tracking-[.18em]"
+                style="
+                  color: rgb(119, 115, 165);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                just a few of them
+              </p>
+              <h2
+                data-template-id="reasons-title"
+                class="canva-text display-font reveal mt-3 font-semibold"
+                style="
+                  color: rgb(69, 69, 104);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 24px;
+                "
+              >
+                Reasons I Love You
+              </h2>
+              <p
+                data-template-id="reasons-helper"
+                class="canva-text reveal mt-3"
+                style="
+                  color: rgb(104, 105, 137);
+                  font-weight: 400;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                Tap each little note to open it
+              </p>
+            </div>
+            <div class="mt-7 grid gap-3 sm:grid-cols-2">
+              <button
+                data-template-id="reason-one"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(243, 232, 239)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-one-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Your gentle heart
+                </h3>
+                <p
+                  data-template-id="reason-one-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  You care so deeply, and the world feels warmer because you are
+                  in it
+                </p>
+              </button>
+              <button
+                data-template-id="reason-two"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(231, 231, 245)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-two-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Your laugh
+                </h3>
+                <p
+                  data-template-id="reason-two-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  It is one of my favorite sounds, especially when it catches me
+                  by surprise
+                </p>
+              </button>
+              <button
+                data-template-id="reason-three"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(232, 239, 243)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-three-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  The way you make things feel safe
+                </h3>
+                <p
+                  data-template-id="reason-three-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  Even the busiest days feel softer when I know you are there
+                </p>
+              </button>
+              <button
+                data-template-id="reason-four"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(240, 225, 233)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-four-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Your beautiful mind
+                </h3>
+                <p
+                  data-template-id="reason-four-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  I love hearing every thought, dream, story, and strange little
+                  idea you share
+                </p>
+              </button>
+              <button
+                data-template-id="reason-five"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(238, 231, 244)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-five-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Your kindness
+                </h3>
+                <p
+                  data-template-id="reason-five-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  You leave softness everywhere you go, often without even
+                  noticing
+                </p>
+              </button>
+              <button
+                data-template-id="reason-six"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(226, 235, 243)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-six-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Our silly little moments
+                </h3>
+                <p
+                  data-template-id="reason-six-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  The laughs, the tiny jokes, the random moments that somehow
+                  become my favorites
+                </p>
+              </button>
+              <button
+                data-template-id="reason-seven"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(241, 226, 235)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-seven-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  The way you love
+                </h3>
+                <p
+                  data-template-id="reason-seven-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  It is patient, warm, thoughtful, and something I never want to
+                  take for granted
+                </p>
+              </button>
+              <button
+                data-template-id="reason-eight"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(232, 228, 242)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-eight-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  You are entirely yourself
+                </h3>
+                <p
+                  data-template-id="reason-eight-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  There is no one else like you, and I love every wonderfully
+                  unique part of you
+                </p>
+              </button>
+              <button
+                data-template-id="reason-nine"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(229, 237, 241)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-nine-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  You make ordinary days magic
+                </h3>
+                <p
+                  data-template-id="reason-nine-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  A normal day with you somehow becomes a day I want to remember
+                  forever
+                </p>
+              </button>
+              <button
+                data-template-id="reason-ten"
+                class="canva-card reason-card focusable reveal rounded-3xl p-5"
+                type="button"
+                aria-expanded="false"
+                style="background: rgb(243, 232, 238)"
+              >
+                <span aria-hidden="true">♡</span>
+                <h3
+                  data-template-id="reason-ten-title"
+                  class="canva-text ml-2 inline font-bold"
+                  style="
+                    color: rgb(83, 84, 119);
+                    font-weight: 700;
+                    font-style: normal;
+                    font-size: 19px;
+                  "
+                >
+                  Because you are you
+                </h3>
+                <p
+                  data-template-id="reason-ten-message"
+                  class="canva-text reason-message text-sm leading-relaxed"
+                  style="
+                    color: rgb(101, 101, 131);
+                    font-weight: 400;
+                    font-style: normal;
+                    font-size: 16px;
+                  "
+                >
+                  And that, all by itself, is more than enough reason for me
+                </p>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="page" data-page="5" aria-label="Final message">
+          <div class="page-content max-w-3xl text-center">
+            <div
+              data-template-id="final-panel"
+              class="canva-panel glass rounded-[2.5rem] px-7 py-12 sm:px-12"
+              style="background: rgba(255, 255, 255, 0.58)"
+            >
+              <div class="reveal text-5xl" aria-hidden="true">💌</div>
+              <p
+                data-template-id="final-eyebrow"
+                class="canva-text reveal mt-6 text-xs font-bold uppercase tracking-[.18em]"
+                style="
+                  color: rgb(119, 115, 165);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                one last thing
+              </p>
+              <h2
+                data-template-id="final-title"
+                class="canva-text display-font reveal mt-4 font-semibold leading-tight"
+                style="
+                  color: rgb(69, 69, 104);
+                  font-weight: 700;
+                  font-style: normal;
+                  font-size: 24px;
+                  line-height: 1.08;
+                "
+              >
+                Thank you for being my favorite place to be
+              </h2>
+              <p
+                data-template-id="final-message"
+                class="canva-text reveal mx-auto mt-6 max-w-xl leading-relaxed"
+                style="
+                  color: rgb(92, 93, 130);
+                  font-weight: 400;
+                  font-style: normal;
+                  font-size: 18px;
+                  line-height: 1.6;
+                "
+              >
+                No matter how many little pieces of my heart I turn into gifts
+                for you, they'll never quite hold all the love I have for you
+              </p>
+              <p
+                data-template-id="final-signature"
+                class="canva-text reveal mt-7 text-sm font-semibold italic"
+                style="
+                  color: rgb(116, 113, 158);
+                  font-weight: 600;
+                  font-style: normal;
+                  font-size: 16px;
+                "
+              >
+                Happy Girlfriend Day, my love ♡
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+      <nav class="nav-bar" aria-label="Page navigation">
+        <div class="nav-inner">
+          <button
+            id="prev-button"
+            data-template-id="prev-button"
+            class="canva-button nav-button focusable"
+            type="button"
+            style="
+              background: rgb(245, 243, 250);
+              color: rgb(91, 93, 131);
+              font-weight: 700;
+              font-style: normal;
+              font-size: 16px;
+            "
+          >
+            ← Back
+          </button>
+          <div class="dots" aria-label="Page selector">
+            <button
+              class="dot active focusable"
+              type="button"
+              data-target="0"
+              aria-label="Go to welcome"
+            ></button
+            ><button
+              class="dot focusable"
+              type="button"
+              data-target="1"
+              aria-label="Go to our story"
+            ></button
+            ><button
+              class="dot focusable"
+              type="button"
+              data-target="2"
+              aria-label="Go to tiny gifts"
+            ></button
+            ><button
+              class="dot focusable"
+              type="button"
+              data-target="3"
+              aria-label="Go to days together"
+            ></button
+            ><button
+              class="dot focusable"
+              type="button"
+              data-target="4"
+              aria-label="Go to reasons I love you"
+            ></button
+            ><button
+              class="dot focusable"
+              type="button"
+              data-target="5"
+              aria-label="Go to final message"
+            ></button>
+          </div>
+          <button
+            id="next-button"
+            data-template-id="next-button"
+            class="canva-button nav-button focusable"
+            type="button"
+            style="
+              background: rgb(119, 115, 165);
+              color: rgb(255, 255, 255);
+              font-weight: 700;
+              font-style: normal;
+              font-size: 16px;
+            "
+          >
+            Next →
+          </button>
+        </div>
+      </nav>
+    </div>
+    <audio id="song-player" preload="metadata">
+      <source src="Reach_Out_And_Kiss_Me_.mp3" type="audio/mpeg" />
+    </audio>
+    <script
+      src="/_sdk/afc2d393c2ac926b.editing_sdk.js"
+      integrity="sha512-Ue7lZoRec1IGq7j3H/38aWZalTxanTjFGoCKdWTFUGFJwCO6Pinekpb6vP1nEQ3ZFuEOglmaFKfrRMeLheTxnw=="
+    ></script>
+    <script>
+      const pages = [...document.querySelectorAll(".page")];
+      const dots = [...document.querySelectorAll(".dot")];
+      const prevButton = document.getElementById("prev-button");
+      const nextButton = document.getElementById("next-button");
+      let currentPage = 0;
+      let touchStart = 0;
+
+      function showPage(index) {
+        if (index < 0 || index >= pages.length || index === currentPage) return;
+        pages[currentPage].classList.remove("active");
+        currentPage = index;
+        pages[currentPage].classList.add("active");
+        dots.forEach((dot, i) =>
+          dot.classList.toggle("active", i === currentPage),
+        );
+        prevButton.disabled = currentPage === 0;
+        nextButton.disabled = currentPage === pages.length - 1;
+      }
+
+      prevButton.addEventListener("click", () => showPage(currentPage - 1));
+      nextButton.addEventListener("click", () => showPage(currentPage + 1));
+      dots.forEach((dot) =>
+        dot.addEventListener("click", () =>
+          showPage(Number(dot.dataset.target)),
+        ),
+      );
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowRight") showPage(currentPage + 1);
+        if (event.key === "ArrowLeft") showPage(currentPage - 1);
+      });
+
+      document.querySelector(".page-stage").addEventListener(
+        "touchstart",
+        (event) => {
+          touchStart = event.changedTouches[0].screenX;
+        },
+        { passive: true },
+      );
+      document.querySelector(".page-stage").addEventListener(
+        "touchend",
+        (event) => {
+          const difference = event.changedTouches[0].screenX - touchStart;
+          if (Math.abs(difference) > 55)
+            showPage(currentPage + (difference < 0 ? 1 : -1));
+        },
+        { passive: true },
+      );
+
+      document.querySelectorAll(".gift-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const open = card.classList.toggle("is-open");
+          card.setAttribute("aria-expanded", String(open));
+        });
+      });
+
+      document.querySelectorAll(".reason-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const open = card.classList.toggle("is-open");
+          card.setAttribute("aria-expanded", String(open));
+        });
+      });
+
+      function updateDayCount() {
+        const start = Date.UTC(2024, 9, 8);
+        const now = new Date();
+        const today = Date.UTC(
+          now.getUTCFullYear(),
+          now.getUTCMonth(),
+          now.getUTCDate(),
+        );
+        document.getElementById("day-count").textContent = (
+          Math.max(0, Math.floor((today - start) / 86400000)) + 1
+        ).toLocaleString();
+      }
+
+      const musicButton = document.getElementById("spotify-button");
+      const songPlayer = document.getElementById("song-player");
+      const volumeControl = document.getElementById("volume-control");
+      let isMusicPlaying = false;
+      songPlayer.volume = Number(volumeControl.value);
+
+      function setMusicButtonState(isPlaying) {
+        isMusicPlaying = isPlaying;
+        musicButton.classList.toggle("is-playing", isPlaying);
+        musicButton.setAttribute(
+          "aria-label",
+          `${isPlaying ? "Pause" : "Play"} Reach Out And Kiss Me by Love Spells`,
+        );
+        musicButton.querySelector(".music-icon").textContent = isPlaying
+          ? "⏸"
+          : "▶";
+      }
+
+      musicButton.addEventListener("click", () => {
+        if (isMusicPlaying) {
+          setMusicButtonState(false);
+          songPlayer.pause();
+          return;
+        }
+        setMusicButtonState(true);
+        songPlayer.play().catch(() => setMusicButtonState(false));
+      });
+
+      songPlayer.addEventListener("play", () => setMusicButtonState(true));
+      songPlayer.addEventListener("pause", () => setMusicButtonState(false));
+      songPlayer.addEventListener("ended", () => setMusicButtonState(false));
+      volumeControl.addEventListener("input", () => {
+        songPlayer.volume = Number(volumeControl.value);
+      });
+
+      window.addEventListener("load", () => {
+        updateDayCount();
+        prevButton.disabled = true;
+        setTimeout(
+          () =>
+            document.getElementById("loading-screen").classList.add("is-gone"),
+          1700,
+        );
+        lucide.createIcons();
+      });
+    </script>
+  </body>
+</html>
